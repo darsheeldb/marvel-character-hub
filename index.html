@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Home | Marvel Character Hub</title><link rel="stylesheet" href="./style.css">
+</head>
+<body><a class="skip-link" href="#main-content">Skip to main content</a>
+<header>
+<div class="nav-wrap"><a class="brand" href="index.html">MARVEL CHARACTER HUB</a>
+<nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="deadpool.html">Deadpool</a><a href="wolverine.html">Wolverine</a><a href="cable.html">Cable</a><a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="hero"><img class="accent" src="images/divider.svg" alt="">
+<h1>Marvel Character Hub</h1>
+<p class="lead">Explore three memorable characters from Marvel stories: Deadpool, Wolverine, and Cable. Learn about their backgrounds, abilities, and personalities.</p><a class="button" href="#characters">Explore Characters</a> <a class="button" href="#compare">Compare Characters</a> <a class="button" href="#quiz-heading">Take the Quiz</a>
+</section>
+<section id="characters">
+<h2>Meet the Characters</h2>
+<div class="cards">
+<article class="card">
+<div class="card-art"><img src="./images/deadpool.svg" alt="Red and black Deadpool mask illustration">
+</div>
+<h3>Deadpool</h3>
+<p>Wade Wilson is a skilled fighter known for his healing ability, unpredictable personality, and humor.</p><a class="button" href="deadpool.html">Read about Deadpool</a>
+</article>
+<article class="card">
+<div class="card-art"><img src="./images/wolverine.svg" alt="Wolverine claw illustration">
+</div>
+<h3>Wolverine</h3>
+<p>Logan is known for enhanced senses, a powerful healing factor, and retractable claws.</p><a class="button" href="wolverine.html">Read about Wolverine</a>
+</article>
+<article class="card">
+<div class="card-art"><img src="./images/cable.svg" alt="Cable illustration">
+</div>
+<h3>Cable</h3>
+<p>Nathan Summers is a serious fighter who combines combat skills with advanced technology.</p><a class="button" href="cable.html">Read about Cable</a>
+</article>
+</div>
+</section>
+<section id="compare" class="panel" aria-labelledby="compare-heading">
+<h2 id="compare-heading">Compare Characters</h2>
+<div class="compare-controls">
+<div class="field"><label for="first-character">First character</label><select id="first-character"><option>Deadpool</option><option>Wolverine</option><option>Cable</option></select>
+</div>
+<div class="field"><label for="second-character">Second character</label><select id="second-character"><option>Deadpool</option><option selected>Wolverine</option><option>Cable</option></select>
+</div>
+</div>
+<p id="compare-status" role="status">
+</p>
+<div id="compare-details">
+</div>
+</section>
+<section class="quiz-panel" aria-labelledby="quiz-heading">
+<h2 id="quiz-heading">Marvel Character Quiz</h2>
+<p>Test what you know about Deadpool, Wolverine, and Cable. Answer all four questions, then check your score.</p>
+<form id="marvel-quiz">
+<div class="field"><label for="question1">1. Which character is known for breaking the fourth wall and talking to readers?</label><select id="question1" required><option value="">Choose an answer</option><option value="healing">Deadpool</option><option value="claws">Wolverine</option><option value="technology">Cable</option></select>
+</div>
+<div class="field"><label for="question2">2. Which character is known for retractable claws?</label><select id="question2" required><option value="">Choose an answer</option><option value="healing">Deadpool</option><option value="claws">Wolverine</option><option value="technology">Cable</option></select>
+</div>
+<div class="field"><label for="question3">3. Which character often uses advanced technology and equipment?</label><select id="question3" required><option value="">Choose an answer</option><option value="healing">Deadpool</option><option value="claws">Wolverine</option><option value="technology">Cable</option></select>
+</div>
+<div class="field"><label for="question4">4. Which character's stories often involve time travel?</label><select id="question4" required><option value="">Choose an answer</option><option value="healing">Deadpool</option><option value="claws">Wolverine</option><option value="time">Cable</option></select>
+</div>
+<button class="button" type="submit">Check My Answers</button>
+<button class="button" type="reset">Reset Quiz</button>
+</form>
+<p id="quiz-result" class="quiz-result" role="status" aria-live="polite" aria-atomic="true">
+</p><ol id="quiz-feedback"></ol>
+</section>
+<section class="panel" aria-labelledby="audio-heading">
+<h2 id="audio-heading">Audio Introduction</h2><audio controls preload="none" src="Files/introduction.wav">Audio playback is unavailable.</audio><details><summary>Read the transcript</summary>
+<p>Welcome to Marvel Character Hub. Deadpool brings quick healing and jokes that break the fourth wall. Wolverine relies on sharp senses, retractable claws, and close combat. Cable is a time-traveling soldier who plans ahead and uses advanced equipment. Pick two characters to compare, then try the four-question quiz.</p></details>
+</section>
+</main>
+<footer>
+<p>Student project by Darsheel Basnet · Web Systems and Technologies</p>
+<p>Unofficial Marvel fan site.</p>
+</footer>
+<script src="./script.js">
+</script>
+</body>
+</html>

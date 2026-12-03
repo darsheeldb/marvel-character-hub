@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contact | Marvel Character Hub</title><link rel="stylesheet" href="./style.css">
+</head>
+<body><a class="skip-link" href="#main-content">Skip to main content</a>
+<header>
+<div class="nav-wrap"><a class="brand" href="index.html">MARVEL CHARACTER HUB</a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="deadpool.html">Deadpool</a><a href="wolverine.html">Wolverine</a><a href="cable.html">Cable</a><a href="contact.html" aria-current="page">Contact</a>
+</nav>
+</div>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="panel">
+<h1>Contact the Fan Page</h1>
+<p>Try the feedback form with sample information. Your preview stays on this page and clears when you leave or reload.</p>
+<form id="feedback-form" action="contact.html" method="post">
+<div class="field"><label for="name">Name</label><input id="name" type="text" required maxlength="80" autocomplete="name">
+</div>
+<div class="field"><label for="email">Email</label><input id="email" type="email" required maxlength="150" autocomplete="email">
+</div>
+<div class="field"><label for="favorite">Favorite character</label><select id="favorite" required><option value="">Choose a character</option><option>Deadpool</option><option>Wolverine</option><option>Cable</option></select>
+</div>
+<fieldset><legend>What are you commenting on?</legend><label class="choice"><input type="radio" name="topic" value="Character profiles" required> Character profiles</label><label class="choice"><input type="radio" name="topic" value="Comparison or quiz"> Comparison or quiz</label></fieldset>
+<div class="field"><label for="message">Your feedback</label><textarea id="message" required maxlength="600"></textarea>
+</div>
+<label class="choice"><input type="checkbox" required> I am using sample information.</label>
+<button class="button" type="submit">Preview Feedback</button>
+</form>
+<p id="feedback-status" role="status">
+</p>
+<section id="feedback-preview" class="preview" hidden>
+<h2>Feedback preview</h2>
+<p id="feedback-summary">
+</p>
+<p id="feedback-message">
+</p>
+</section>
+</section>
+</main>
+<footer>
+<p>Student project by Darsheel Basnet · Web Systems and Technologies</p>
+<p>Unofficial Marvel fan site.</p>
+</footer>
+<script src="script.js">
+</script>
+</body>
+</html>
